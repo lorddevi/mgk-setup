@@ -1,0 +1,5 @@
+#+title: MGK-Setup
+
+* MGK-Setup Fedora Configuration Scripts
+
+This repo contains scripts and assets that I use to setup my user environment on new Fedora installations.
